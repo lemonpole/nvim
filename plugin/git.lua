@@ -5,7 +5,4 @@ vim.pack.add({
 })
 
 require("gitsigns").setup({})
-
-require("neogit").setup({
-  kind = "replace",
-})
+require("neogit").setup({})
