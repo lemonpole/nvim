@@ -2,4 +2,7 @@ vim.pack.add({
   "https://github.com/ibhagwan/fzf-lua",
 })
 
-require("fzf-lua").setup({ fzf_colors = true })
+require("fzf-lua").setup({
+  fzf_colors = true,
+  buffers = { cwd_only = true }
+})
