@@ -3,6 +3,5 @@ vim.pack.add({
 })
 
 require("fzf-lua").setup({
-  fzf_colors = true,
-  buffers = { cwd_only = true }
+  fzf_colors = true
 })
