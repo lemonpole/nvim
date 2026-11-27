@@ -10,6 +10,7 @@ vim.o.ignorecase = true
 vim.o.list = true
 vim.o.number = true
 vim.o.scrolloff = 10
+vim.o.showtabline = 2
 vim.o.signcolumn = "yes"
 vim.o.smartcase = true
 vim.o.splitbelow = true
