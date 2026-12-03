@@ -48,6 +48,10 @@
       "rev": "99326a1310fb2d616b455d2fd16d01bf00682f06",
       "src": "https://github.com/NeogitOrg/neogit"
     },
+    "nordic.nvim": {
+      "rev": "d17a2f73689f47359025804a41b9a9451acf5286",
+      "src": "https://github.com/AlexvZyl/nordic.nvim"
+    },
     "nvim-lspconfig": {
       "rev": "229b79051b380377664edc4cbd534930154921a1",
       "src": "https://github.com/neovim/nvim-lspconfig"
