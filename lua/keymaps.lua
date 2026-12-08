@@ -11,3 +11,6 @@ vim.keymap.set("n", "<leader>fg", "<cmd>FzfLua live_grep<cr>")
 
 -- neogit - tui for git
 vim.keymap.set("n", "<leader>gg", "<cmd>Neogit<cr>")
+
+-- themery - theme switcher
+vim.keymap.set("n", "<leader>tt", "<cmd>Themery<cr>")
