@@ -1,5 +1,9 @@
 {
   "plugins": {
+    "blade-runner.nvim": {
+      "rev": "396af5853f783a9cdfb873e034cf6a4f6a3585bb",
+      "src": "https://github.com/alibi85/blade-runner.nvim"
+    },
     "catppuccin": {
       "rev": "0303a7208dba448c459767486a38a6ec05c4216b",
       "src": "https://github.com/catppuccin/nvim"
@@ -67,6 +71,10 @@
     "onedark.nvim": {
       "rev": "df4792accde9db0043121f32628bcf8e645d9aea",
       "src": "https://github.com/navarasu/onedark.nvim"
+    },
+    "papercolor-theme": {
+      "rev": "0cfe64ffb24c21a6101b5f994ca342a74c977aef",
+      "src": "https://github.com/NLKNguyen/papercolor-theme"
     },
     "quicker.nvim": {
       "rev": "4a6883cb13fe097a20a046eb55f6dffd239276e3",
