@@ -2,6 +2,16 @@ vim.pack.add({
   "https://github.com/ibhagwan/fzf-lua",
 })
 
-require("fzf-lua").setup({
-  fzf_colors = true
-})
+-- fixes slowness issues on windows
+if vim.fn.has("win32") == 1 then
+  require("fzf-lua").setup({
+    fzf_colors = true,
+    files = {
+      file_icons = false,
+    }
+  })
+else
+  require("fzf-lua").setup({
+    fzf_colors = true,
+  })
+end
