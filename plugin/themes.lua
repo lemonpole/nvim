@@ -5,6 +5,7 @@ vim.pack.add({ "https://github.com/AlexvZyl/nordic.nvim" })
 vim.pack.add({ "https://github.com/vimcolorschemes/olive-crt.nvim" })
 vim.pack.add({ "https://github.com/navarasu/onedark.nvim" })
 vim.pack.add({ "https://github.com/NLKNguyen/papercolor-theme" })
+vim.pack.add({ "https://github.com/srcery-colors/srcery-vim" })
 vim.pack.add({ "https://github.com/zaldih/themery.nvim" })
 
 require("themery").setup({
@@ -19,5 +20,6 @@ require("themery").setup({
     "olive-crt",
     "onedark",
     "papercolor",
+    "srcery"
   },
 })

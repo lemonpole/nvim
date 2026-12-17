@@ -80,6 +80,10 @@
       "rev": "4a6883cb13fe097a20a046eb55f6dffd239276e3",
       "src": "https://github.com/stevearc/quicker.nvim"
     },
+    "srcery-vim": {
+      "rev": "49764b4ec709ce170687f04f1103641a55fcf4e0",
+      "src": "https://github.com/srcery-colors/srcery-vim"
+    },
     "statuscol.nvim": {
       "rev": "c46172d0911aa5d49ba5f39f4351d1bb7aa289cc",
       "src": "https://www.github.com/luukvbaal/statuscol.nvim"
