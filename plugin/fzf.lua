@@ -6,7 +6,7 @@ vim.pack.add({
 if vim.fn.has("win32") == 1 then
   require("fzf-lua").setup({
     fzf_colors = true,
-    files = {
+    defaults = {
       file_icons = false,
     }
   })
