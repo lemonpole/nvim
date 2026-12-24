@@ -1,5 +1,6 @@
 vim.diagnostic.config({ virtual_text = true })
 
+vim.g.loaded_nvim_dir_plugin = 1
 vim.g.mapleader = " "
 
 vim.o.confirm = true
