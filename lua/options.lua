@@ -31,6 +31,4 @@ if vim.fn.has("win32") == 1 then
 end
 
 -- hide built-in themes
-vim.opt.wildignore:append({
-  "*/runtime/colors/*",
-})
+vim.opt.wildignore:append("*/runtime/colors/*")
