@@ -8,7 +8,12 @@ if vim.fn.has("win32") == 1 then
     fzf_colors = true,
     defaults = {
       file_icons = false,
-    }
+    },
+    winopts = {
+      preview = {
+        layout = "vertical"
+      },
+    },
   })
 else
   require("fzf-lua").setup({
