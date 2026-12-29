@@ -3,7 +3,7 @@ vim.diagnostic.config({ virtual_text = true })
 vim.g.loaded_nvim_dir_plugin = 1
 vim.g.mapleader = " "
 
-vim.o.cmdheight = 0
+vim.o.cmdheight = 1
 vim.o.confirm = true
 vim.o.cursorline = true
 vim.o.ff = "unix"
