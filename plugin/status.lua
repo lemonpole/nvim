@@ -5,6 +5,8 @@ vim.pack.add({
 
 require("lualine").setup({
   sections = {
+    lualine_a = {},
+    lualine_b = { "branch" },
     lualine_c = {
       {
         "filename",
