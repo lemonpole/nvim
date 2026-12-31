@@ -10,7 +10,7 @@ vim.o.ff = "unix"
 vim.o.guicursor = ""
 vim.o.ignorecase = true
 vim.o.list = true
-vim.o.number = true
+vim.o.number = false
 vim.o.scrolloff = 10
 vim.o.showtabline = 2
 vim.o.signcolumn = "yes"
@@ -18,6 +18,10 @@ vim.o.smartcase = true
 vim.o.splitbelow = true
 vim.o.splitright = true
 vim.o.swapfile = false
+vim.o.textwidth = 0
+
+-- hide built-in themes
+vim.opt.wildignore:append("*/runtime/colors/*")
 
 if vim.fn.has("win32") == 1 then
   vim.o.completeslash = "slash"
@@ -31,6 +35,3 @@ if vim.fn.has("win32") == 1 then
     vim.o.shellcmdflag = "-c"
   end
 end
-
--- hide built-in themes
-vim.opt.wildignore:append("*/runtime/colors/*")

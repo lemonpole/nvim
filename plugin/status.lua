@@ -12,7 +12,6 @@ require("lualine").setup({
         path = 1,
       },
     },
-    lualine_x = { 'encoding', 'filetype' },
-    lualine_z = {}
-  },
+    lualine_x = { 'filetype' },
+  }
 })
