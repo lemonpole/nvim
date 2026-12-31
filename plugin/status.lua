@@ -6,12 +6,13 @@ vim.pack.add({
 require("lualine").setup({
   sections = {
     lualine_a = {},
-    lualine_b = { "branch" },
     lualine_c = {
       {
         "filename",
         path = 1,
       },
     },
+    lualine_x = { 'encoding', 'filetype' },
+    lualine_z = {}
   },
 })
