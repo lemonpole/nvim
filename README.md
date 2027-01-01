@@ -6,6 +6,7 @@
 - [`fzf`](https://github.com/junegunn/fzf)
 - [`shfmt`](https://github.com/patrickvane/shfmt)
 - [`ripgrep`](https://github.com/BurntSushi/ripgrep)
+- [`xmllint`](http://xmlsoft.org/sources/win32/)
 - [Nerd Fonts](https://www.nerdfonts.com/)
 - [Node Version Manager](https://github.com/nvm-sh/nvm)
 
@@ -20,12 +21,43 @@
 - [MSYS2](https://www.msys2.org/)
 - [`pyenv-win`](https://github.com/pyenv-win/pyenv-win)
 
-### ARM64
+### `lemminx`
 
 If running Windows ARM64 (Parallels, MacOS), `lemminx` must be installed manually using mason:
 
 ```bash
 :MasonInstall --target=win_x64 lemminx
+```
+
+### `xmllint`
+
+Download the following from [http://xmlsoft.org/sources/win32](http://xmlsoft.org/sources/win32).
+
+- `iconv`
+- `libxml2`
+- `libxmlsec`
+- `zlib`
+
+Extract into `%LOCALAPPDATA%/libxml2` and add it to `PATH`.
+
+```bash
+Invoke-WebRequest -Uri http://xmlsoft.org/sources/win32/libxml2-2.7.8.win32.zip -OutFile ~/Downloads/libxml2-2.7.8.win32.zip
+Invoke-WebRequest -Uri http://xmlsoft.org/sources/win32/iconv-1.9.2.win32.zip -OutFile ~/Downloads/iconv-1.9.2.win32.zip
+Invoke-WebRequest -Uri http://xmlsoft.org/sources/win32/libxmlsec-1.2.18.win32.zip -OutFile ~/Downloads/libxmlsec-1.2.18.win32.zip
+Invoke-WebRequest -Uri http://xmlsoft.org/sources/win32/zlib-1.2.5.win32.zip -OutFile ~/Downloads/zlib-1.2.5.win32.zip
+
+Expand-Archive -LiteralPath ~/Downloads/libxml2-2.7.8.win32.zip -DestinationPath ~/Downloads/libxml2-2.7.8.win32.zip.out
+Expand-Archive -LiteralPath ~/Downloads/iconv-1.9.2.win32.zip -DestinationPath ~/Downloads/iconv-1.9.2.win32.zip.out
+Expand-Archive -LiteralPath ~/Downloads/libxmlsec-1.2.18.win32.zip -DestinationPath ~/Downloads/libxmlsec-1.2.18.win32.zip.out
+Expand-Archive -LiteralPath ~/Downloads/zlib-1.2.5.win32.zip -DestinationPath ~/Downloads/zlib-1.2.5.win32.zip.out
+
+mkdir $env:LOCALAPPDATA/libxml2
+mv ~/Downloads/libxml2-2.7.8.win32.zip.out/**/bin/* $env:LOCALAPPDATA/libxml2/
+mv ~/Downloads/iconv-1.9.2.win32.zip.out/**/bin/* $env:LOCALAPPDATA/libxml2/
+mv ~/Downloads/libxmlsec-1.2.18.win32.zip.out/**/bin/* $env:LOCALAPPDATA/libxml2/
+mv ~/Downloads/zlib-1.2.5.win32.zip.out/**/bin/* $env:LOCALAPPDATA/libxml2/
+
+[Environment]::SetEnvironmentVariable('Path', [Environment]::GetEnvironmentVariable('Path', 'User') + ";$env:LOCALAPPDATA\libxml2", 'User')
 ```
 
 # Keyboard Shortcuts
