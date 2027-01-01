@@ -1,5 +1,3 @@
-vim.diagnostic.config({ virtual_text = true })
-
 vim.g.loaded_nvim_dir_plugin = 1
 vim.g.mapleader = " "
 
@@ -19,6 +17,9 @@ vim.o.splitbelow = true
 vim.o.splitright = true
 vim.o.swapfile = false
 vim.o.textwidth = 0
+
+-- enable inline diagnostics
+-- vim.diagnostic.config({ virtual_text = true })
 
 -- hide built-in themes
 vim.opt.wildignore:append("*/runtime/colors/*")
