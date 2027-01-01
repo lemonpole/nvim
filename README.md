@@ -20,6 +20,14 @@
 - [MSYS2](https://www.msys2.org/)
 - [`pyenv-win`](https://github.com/pyenv-win/pyenv-win)
 
+### ARM64
+
+If running Windows inside Parallels on MacOS, `lemminx` must be installed manually using mason:
+
+```bash
+:MasonInstall --target=win_x64 lemminx
+```
+
 # Keyboard Shortcuts
 
 > [!TIP]
