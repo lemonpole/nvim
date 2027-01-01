@@ -22,7 +22,7 @@
 
 ### ARM64
 
-If running Windows inside Parallels on MacOS, `lemminx` must be installed manually using mason:
+If running Windows ARM64 (Parallels, MacOS), `lemminx` must be installed manually using mason:
 
 ```bash
 :MasonInstall --target=win_x64 lemminx
