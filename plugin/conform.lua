@@ -24,6 +24,7 @@ require("conform").setup({
     swift = { "swift" },
     terraform = { "terraform_fmt" },
     go = { "gofmt" },
+    xml = { "xmllint" },
   },
   formatters = {
     shfmt = {
